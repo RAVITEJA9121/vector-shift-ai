@@ -1,0 +1,71 @@
+:root {
+  --color-canvas: #e8eef4;
+  --color-canvas-dot: #c5d0db;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f4f7fa;
+  --color-border: #d0dae4;
+  --color-border-strong: #9aadc0;
+  --color-text: #1a2433;
+  --color-text-muted: #5a6b7d;
+  --color-text-inverse: #f7fafc;
+
+  --color-accent-io: #c9852a;
+  --color-accent-io-soft: #fff4e0;
+  --color-accent-ai: #1f8a7a;
+  --color-accent-ai-soft: #e4f5f2;
+  --color-accent-logic: #3d6ea5;
+  --color-accent-logic-soft: #e8f0f8;
+  --color-danger: #b93c3c;
+  --color-danger-soft: #fdecec;
+  --color-success: #2f7d4a;
+  --color-success-soft: #e8f6ed;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --shadow-node: 0 1px 2px rgba(26, 36, 51, 0.06), 0 4px 12px rgba(26, 36, 51, 0.08);
+  --shadow-node-selected: 0 0 0 2px var(--color-accent-logic), 0 6px 16px rgba(26, 36, 51, 0.12);
+  --shadow-panel: 0 8px 28px rgba(26, 36, 51, 0.14);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  --font-sans: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-mono: "IBM Plex Mono", "SFMono-Regular", monospace;
+
+  --node-min-width: 220px;
+  --handle-size: 10px;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  background: var(--color-canvas);
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
